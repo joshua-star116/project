@@ -1,0 +1,20 @@
+body{
+	margin: 0px;
+	padding: 0px;
+}
+.box{
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+	grid-template-columns: 1fr 1fr 1fr;
+}
+/*.box{
+	display: grid;
+	justify-content: space-evenly;
+	align-items: center;
+	grid-template-columns: 1fr 1fr 1fr;
+}*/
+/*.card{
+	float: left;
+	margin-left: 100px;
+}*/
